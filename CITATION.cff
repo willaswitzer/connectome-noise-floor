@@ -4,9 +4,8 @@ title: "connectome-noise-floor: model-prediction replicability across Drosophila
 authors:
   - family-names: Switzer
     given-names: Willa
-    affiliation: Harvey Mudd College
 version: 1.0.0
-date-released: 2026-11-23
+date-released: 2026-12-10
 license: MIT
 repository-code: "https://github.com/willaswitzer/connectome-noise-floor"
 keywords:

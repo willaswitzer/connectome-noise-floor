@@ -1,8 +1,8 @@
 # Connectome noise floor
 
-> **Status:** preprint in preparation (target late Nov 2026). Results are complete. Numbers may
-> change slightly before submission. Confirmatory analyses follow the pre-registration; anything
-> outside H1–H4 is exploratory.
+> **Status:** preprint submitted to bioRxiv (December 2026); link to follow. Release v1.0.0 matches the
+> submitted manuscript. Confirmatory analyses follow the pre-registration; anything outside H1–H4 is
+> exploratory.
 
 **Do connectome reconstruction errors matter more or less for brain emulation than natural
 differences between individual brains?**
